@@ -1,0 +1,13 @@
+{
+  "windows": {
+    "version": "0.3.0",
+    "notes": "LumaDeck checks for updates at startup and while running in the tray. Check manually from the desktop window or tray menu, read release notes, or postpone a reminder for a day.",
+    "sha256": "3c219c817ee11207f656494085c6a79529a9c32060a2665f74c9a5df9f886931"
+  },
+  "android": {
+    "version": "0.3.0",
+    "versionCode": 3,
+    "notes": "LumaDeck checks for updates when you open the app and while it is active. Check manually from the pairing screen or Connection menu, read release notes, or postpone a reminder for a day.",
+    "sha256": "561c0c9fd981cab7046c75ce67afc6c1a16a5e3823c5fbad6dfcc5ccda92c9ac"
+  }
+}

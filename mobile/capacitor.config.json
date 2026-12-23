@@ -1,0 +1,12 @@
+{
+  "appId": "com.pocketdeck.app",
+  "appName": "LumaDeck",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

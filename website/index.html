@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LumaDeck — Control your Windows PC from Android</title>
+<meta name="description" content="Use your Android phone as a wireless touchpad, keyboard, music remote and landscape desk clock for your Windows PC. Download LumaDeck and pair over Wi-Fi.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js?v=3"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="windows" viewBox="0 0 24 24"><path d="M1 4l9-1.3v8.5H1zm10.5-1.5L23 1v10.2H11.5zM1 12.7h9v8.5L1 20zm10.5 0H23V23l-11.5-1.6z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M6.1 8.1 4 4.5a.65.65 0 0 1 1.1-.7l2.2 3.7a12 12 0 0 1 9.4 0l2.2-3.7a.65.65 0 0 1 1.1.7l-2.1 3.6A11.6 11.6 0 0 1 24 18H0A11.6 11.6 0 0 1 6.1 8.1M7 14a1.1 1.1 0 1 0-2.2 0A1.1 1.1 0 0 0 7 14m12.2 0a1.1 1.1 0 1 0-2.2 0 1.1 1.1 0 0 0 2.2 0" fill-rule="evenodd"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header><nav class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" alt="">LumaDeck</a><div class="navlinks"><a href="#features">Features</a><a href="#setup">How it works</a><a href="#faq">FAQ</a></div><a class="navdownload" href="#download"><svg><use href="#down"/></svg>Download</a></nav></header>
+<main id="top">
+<section class="hero">
+<svg class="ribbon" viewBox="0 0 1440 740" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="beam"><stop stop-color="#40ae9c" stop-opacity="0"/><stop offset=".48" stop-color="#48ffe2"/><stop offset=".78" stop-color="#83afff"/><stop offset="1" stop-color="#8585fb"/></linearGradient></defs><g fill="none" stroke="url(#beam)" id="lines"></g></svg>
+<div class="wrap intro">
+<div class="pitch">
+<div class="platforms"><svg><use href="#android"/></svg> Android <span>+</span><svg><use href="#windows"/></svg> Windows</div>
+<h1>Your phone.<br><em>Your PC remote.</em></h1>
+<p>Turn your Android phone into a wireless mouse, keyboard and music remote for your Windows PC. Just connect both devices to the same Wi-Fi.</p>
+<div class="actions">
+<a href="#download" data-file="exe"><svg><use href="#windows"/></svg>Get for Windows</a>
+<a href="downloads/LumaDeck.apk" download="LumaDeck.apk" data-file="apk"><svg><use href="#android"/></svg>Download APK</a>
+</div>
+<small>Install both apps to get started. No account needed.</small>
+</div>
+<div class="product" aria-label="LumaDeck app previews">
+<div class="device back"><img src="assets/pad.png" alt="LumaDeck touchpad with left and right mouse buttons"></div>
+<div class="device front"><img src="assets/home.png" alt="LumaDeck clock, CPU, RAM and Now Playing controls"></div>
+</div>
+</div></section>
+<section id="features" class="wrap tour">
+<div class="switcher">
+<h2>One phone.<br>Four ways to help.</h2>
+<div id="options">
+<button aria-pressed="true" data-screen="pad">Use it as a mouse<span>Mouse battery dead? Drag one finger to move the pointer, tap to click and scroll with two fingers.</span></button>
+<button aria-pressed="false" data-screen="keys">Type from the couch<span>Enter a search, send text to the active window or use shortcuts with Ctrl, Alt and the function keys.</span></button>
+<button aria-pressed="false" data-screen="windows">Switch windows and tabs<span>Open an app or bring a window forward. Select a browser to move between tabs, close one or bring it back.</span></button>
+<button aria-pressed="false" data-screen="home">Control your music<span>Skip tracks, pause playback or adjust the volume without leaving the window you’re working in.</span></button>
+</div></div>
+<div class="screen-stage"><div class="device"><img id="feature-image" src="assets/pad.png" alt="Touchpad screen"></div></div>
+</section>
+<section class="ambient"><div class="wrap">
+<div class="device landscape"><img src="assets/clock.png" alt="Landscape clock with CPU and RAM usage, song details and an audio visualizer"></div>
+<div><h2>A clock that moves with your music.</h2><p>Tap the clock icon and turn your phone sideways. Watch the visualizer respond to your PC’s sound, check CPU and RAM usage, or change tracks from your desk.</p><p>Choose a gradient or your own photo. Adjust the blur and brightness, then add drifting particles for a little depth.</p><small>App screenshots use sample data. Track details depend on the Windows media player.</small></div>
+</div></section>
+<section id="setup" class="wrap setup"><h2>From download to first click.</h2>
+<ol>
+<li><h3>Open LumaDeck on your PC</h3><p>Download the Windows EXE and double-click it. Keep the window open to see your PC address and five-minute pairing code.</p></li>
+<li><h3>Install the Android app</h3><p>Download the APK on your phone and open it to install. Connect both devices to the same trusted Wi-Fi network.</p></li>
+<li><h3>Pair and take control</h3><p>Enter the code on your phone and tap <b>Pair and connect</b>. Open <b>Controls → Touchpad</b> and move your finger. LumaDeck remembers the pairing.</p></li>
+</ol></section>
+<section id="download"><div class="wrap"><h2>Get LumaDeck</h2><p>Version 0.3.0 · Download one app for each device.</p>
+<div class="downloads">
+<a href="#download" data-file="exe"><svg><use href="#windows"/></svg><span>Windows PC<small>64-bit Windows · EXE · 40.3 MB</small></span><svg><use href="#down"/></svg></a>
+<a href="downloads/LumaDeck.apk" download="LumaDeck.apk" data-file="apk"><svg><use href="#android"/></svg><span>Android phone<small>Android 8+ · APK · 153 KB</small></span><svg><use href="#down"/></svg></a>
+</div>
+<p>Already using v0.2? Install this update once to get future release notifications. On Windows, quit LumaDeck from the tray before replacing the EXE. On Android, open the APK and choose Update.</p>
+<noscript>Enable JavaScript to download the Windows app.</noscript><small id="notice">The Windows app is unsigned. Android installs directly from an APK outside Google Play. Your device may display a warning. Only install files from a source you trust.</small>
+</div></section>
+<section id="faq" class="wrap faq"><h2>Questions?</h2><div>
+<details><summary>Do I need a mouse or keyboard?</summary><p>You need a way to open LumaDeck on your PC for initial setup. Once paired, use the phone for everyday pointer movements, clicks, typing and shortcuts. Enable “Start when I sign in” to have it ready next time.</p></details>
+<details><summary>What if my phone can’t find my PC?</summary><p>Check that both devices are on the same Wi-Fi and the desktop app is running. On your phone, open Connection settings and enter the PC address and port shown in the desktop window. If your code expired, use the new one.</p></details>
+<details><summary>Can I close the desktop window?</summary><p>Yes. LumaDeck stays in the Windows system tray. Double-click the tray icon to reopen it, or choose Quit to stop remote control.</p></details>
+<details><summary>Does it work without internet?</summary><p>After installation, remote controls use your local network. You can use them without internet if your Wi-Fi allows devices to communicate. Keep pairing codes private because a paired device can control your PC.</p></details>
+<details><summary>Does it work on iPhone or Mac?</summary><p>This release pairs an Android phone with a 64-bit Windows desktop or laptop.</p></details>
+</div></section>
+</main><footer><div class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" alt="">LumaDeck</a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

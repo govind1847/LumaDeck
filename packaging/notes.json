@@ -1,0 +1,4 @@
+{
+ "windows":"LumaDeck checks for updates at startup and while running in the tray. Check manually from the desktop window or tray menu, read release notes, or postpone a reminder for a day.",
+ "android":"LumaDeck checks for updates when you open the app and while it is active. Check manually from the pairing screen or Connection menu, read release notes, or postpone a reminder for a day."
+}
