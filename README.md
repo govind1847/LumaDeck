@@ -1,4 +1,4 @@
-# PocketDeck v0.2
+# LumaDeck v0.2
 
 PocketDeck connects a phone to a desktop on the same Wi-Fi. Use the Windows tab to start apps, including Windows Terminal (PowerShell fallback), Explorer, Calculator and Notepad. Chrome and VS Code appear when detected in common install locations. The coding shortcut still toggles an editor terminal.
 
